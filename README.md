@@ -1,5 +1,8 @@
 # Rerun ❤️ Open Source
-<img src="rerun-logo.png">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="rerun-wordmark-liquid-dark.png">
+  <img src="rerun-wordmark-liquid-light.png" alt="Rerun" width="400">
+</picture>
 
 This repository tracks our involvement and contribution to the open source ecosystem at [Rerun](https://www.rerun.io/).
 
